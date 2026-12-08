@@ -1,0 +1,6 @@
+{
+  "name": "ScanText Test",
+  "description": "Local on-device handwriting and text recognition using bundled ML Kit Latin OCR and the Android system photo picker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
